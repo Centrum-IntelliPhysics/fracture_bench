@@ -99,13 +99,6 @@ python plot_predictions.py  # decoded predictions vs. ground truth
 
 Each `train.py` trains, evaluates on the test set and plots in one run. Checkpoints go to `results_width/` (FNO) or `results_deeponet/` (DeepONet and Latent DeepONet) inside the run folder.
 
-## Notes
-
-- The training losses differ between architectures and are listed in the paper. All models are compared with the same test metric: the masked MSE for Dataset 1 and the MSE for Dataset 2.
-- Normalization is fixed inside the scripts. Dataset 1 displacements are scaled by 10⁴, masked inside the hole, and min-max normalized with training-set constants. For Dataset 2, E(x) is min-max normalized.
-- Dataset 1 DeepONet did not reach the error threshold at 44 load steps; that configuration is included for completeness.
-- Figures use Times New Roman when a `times.ttf` file is in the run folder; otherwise the matplotlib default font is used.
-
 ## Citation
 
 If you use this code or the datasets, please cite the paper (reference to be added on publication) and the two dataset DOIs above.
