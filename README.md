@@ -43,7 +43,7 @@ dataset1/                              input u(x,0)  ->  vector phase field d(x,
   latent_deeponet/{11,22,44}_load_steps/
     encoder/                           MLP autoencoder (latent dimension 256); run first
     train.py                           DeepONet in the latent space
-  unet/  cddpm/                        to be added
+  unet/  cddpm/                        
 
 dataset2/                              input [d(x,0), E(x)]  ->  phase field d(x,t_f)
   fno/                                 2D FNO
@@ -53,7 +53,7 @@ dataset2/                              input [d(x,0), E(x)]  ->  phase field d(x
     train.py                           DeepONet in the latent space
     test_only.py                       reloads the trained weights, writes per-sample test MSE
     plot_predictions.py, plot_samples.py
-  unet/  cddpm/                        to be added
+  unet/  cddpm/                        
 ```
 
 The 11-, 22- and 44-step folders of Dataset 1 train on every 4th, every 2nd and every stored load step, respectively.
