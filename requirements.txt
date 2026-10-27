@@ -1,0 +1,10 @@
+jax
+flax
+optax
+equinox
+numpy
+scipy
+matplotlib
+seaborn
+scikit-learn
+termcolor
